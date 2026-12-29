@@ -1,5 +1,17 @@
 # MacXTMachine
 
+## License and attribution
+
+**MacXT is based on Previous NeXT Emulator.** This package is part of the
+MacXT project and is distributed under **GPL-2.0-or-later**; see [LICENSE](LICENSE).
+Previous is by Andreas Grabher, Simon Schubiger, Gilles Fétis and its contributors.
+See [Previous](https://previous.nextcommunity.net/) and its
+[source](https://sourceforge.net/projects/previous/).
+
+The separate M68K package retains its existing MIT license and is not relicensed.
+Existing third-party copyright and license notices remain applicable.
+No NeXT ROM or operating-system license is granted by this project.
+
 The emulated NeXT machine layer used by MacXT: the 68k processor on its bus,
 board-register integration, memory and video access, device time, and run loop.
 Supports NeXTcube, NeXTcube Turbo, NeXTstation Color and NeXTstation Turbo Color,
@@ -48,5 +60,5 @@ both initial 16 MiB windows. The compatibility comparison was bounded, not an
 audit of every function. The detailed comparison remains in the MacXT repository.
 
 Guest ROMs and operating systems, including NeXTSTEP 3.3 and OPENSTEP 4.2, are
-not distributed here. Supply them separately. The MIT license covers this
+not distributed here. Supply them separately. The GPL-2.0-or-later license covers this
 package's code, not guest software or separately licensed dependencies.

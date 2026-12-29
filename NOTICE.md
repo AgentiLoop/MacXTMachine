@@ -1,6 +1,18 @@
+## License and attribution
+
+**MacXT is based on Previous NeXT Emulator.** This package is part of the
+MacXT project and is distributed under **GPL-2.0-or-later**; see [LICENSE](LICENSE).
+Previous is by Andreas Grabher, Simon Schubiger, Gilles Fétis and its contributors.
+See [Previous](https://previous.nextcommunity.net/) and its
+[source](https://sourceforge.net/projects/previous/).
+
+The separate M68K package retains its existing MIT license and is not relicensed.
+Existing third-party copyright and license notices remain applicable.
+No NeXT ROM or operating-system license is granted by this project.
+
 # Moved source
 
-The sources and tests of this package moved here from MacXTCore (`Packages/MacXTCore/Sources/MacXTCore/` and `Packages/MacXTCore/Tests/MacXTCoreTests/`, MacXT d81a4fd) when it was split into the machine and the app. Behaviour is unchanged. What changed: `public` on the machine's interface; `Codable` on `MachineType` and `CPUModel`, which the app used to add; `ScreenSize.swift` renamed `LargerScreen.swift`; and one new file, `MachineAccess.swift`, through which the app reads and sets what it used to reach on the bus. File names and hashes are in PROVENANCE.json. `CLEANROOM_SPEC.md` holds the machine half of the application's specification, moved from the repository's top-level `CLEANROOM_SPEC.md`. Original MIT copyright retained in LICENSE.
+The sources and tests of this package moved here from MacXTCore (`Packages/MacXTCore/Sources/MacXTCore/` and `Packages/MacXTCore/Tests/MacXTCoreTests/`, MacXT d81a4fd) when it was split into the machine and the app. Behaviour is unchanged. What changed: `public` on the machine's interface; `Codable` on `MachineType` and `CPUModel`, which the app used to add; `ScreenSize.swift` renamed `LargerScreen.swift`; and one new file, `MachineAccess.swift`, through which the app reads and sets what it used to reach on the bus. File names and hashes are in PROVENANCE.json. `CLEANROOM_SPEC.md` holds the machine half of the application's specification, moved from the repository's top-level `CLEANROOM_SPEC.md`. Original copyright retained in LICENSE; the current license is GPL-2.0-or-later.
 
 # The glue registers
 
