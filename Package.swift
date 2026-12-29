@@ -11,7 +11,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/AgentiLoop/MacXTHost.git", revision: "aee4784fbf0fb442227c51620e9cae426d3909d9"),
         .package(url: "https://github.com/AgentiLoop/MacXTChips.git", revision: "21099a9b45dc5a4ec9c67c86e97510945cb0aa22"),
-        .package(url: "https://github.com/AgentiLoop/MacXTBoard.git", revision: "604755464fbd047ac40c7132e5d8779d23277393"),
+        .package(url: "https://github.com/AgentiLoop/MacXTBoard.git", revision: "200aa36f7c4d4cf3dcbd434030858223311766c8"),
         .package(url: "https://github.com/AgentiLoop/MacXTDimension.git", revision: "4c555418fd32c9a6aaaab303b054a27e0848dd03"),
         .package(url: "https://github.com/AgentiLoop/MacXTPlus.git", revision: "b7394e3abded18de4995ebdb851a7a0192920452"),
         .package(url: "https://github.com/AgentiLoop/M68K.git", revision: "813e75bc7c7df76521a80451bf67f19895c31144")
